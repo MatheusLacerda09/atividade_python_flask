@@ -1,0 +1,18 @@
+[
+    {
+        "nome_do_jogo": "Valorant",
+        "genero": "FPS Tático",
+        "criador": "Riot Games",
+        "ano_publicacao": 2020,
+        "isbn": 2021,
+        "status": "disponivel"
+    },
+    {
+        "nome_do_jogo": "Cs-go",
+        "genero": "FPS Tático",
+        "criador": "Valve",
+        "ano_publicacao": 2012,
+        "isbn": 2022,
+        "status": "disponivel"
+    }
+]
